@@ -1,0 +1,32 @@
+{
+  "backbone": {
+    "num_layers": 6,
+    "hidden_dim": 64,
+    "message_passing_cutoff_A": 6.0,
+    "hamiltonian_cutoff_A": 13.0,
+    "message_decay": "exponential",
+    "message_decay_cutoff_A": 6.0
+  },
+  "ewald": {
+    "enabled": true,
+    "source_mode": "node_mlp",
+    "gaussian_width_A": 4.0,
+    "grid_spacing_A": 12.0,
+    "remove_self_interaction": true
+  },
+  "rmn": {
+    "enabled": true,
+    "output_enabled": true,
+    "normalization": "layer_norm"
+  },
+  "cell_correction": {
+    "enabled": true,
+    "feature_mode": "volume_per_formula_unit",
+    "hidden_dim": 64,
+    "zero_init": true
+  },
+  "induction": {
+    "enabled": false,
+    "initial_kappa": 0.5
+  }
+}

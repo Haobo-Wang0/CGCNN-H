@@ -1,0 +1,7 @@
+figure,atoms,time_ps,k_points,method,path_gap_eV,signed_gap_error_meV,mae_10v10c_meV
+Fig. S6,288,20.0,481,DFT–Wannier,1.135670,0.00,0.00
+Fig. S6,288,20.0,481,SR,1.310627,174.96,41.25
+Fig. S6,288,20.0,481,SR+LR,1.145936,10.27,11.66
+Fig. S7,2592,16.0,69,DFT–Wannier,1.733613,0.00,0.00
+Fig. S7,2592,16.0,69,SR,1.695447,-38.17,16.68
+Fig. S7,2592,16.0,69,SR+LR,1.730212,-3.40,4.69

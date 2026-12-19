@@ -1,0 +1,35 @@
+# Band structures at 468 TeX pt (164.483188 mm).
+font.family: sans-serif
+font.sans-serif: DejaVu Sans
+font.size: 9
+axes.labelsize: 10
+xtick.labelsize: 9
+ytick.labelsize: 9
+legend.fontsize: 9
+mathtext.fontset: custom
+mathtext.rm: DejaVu Sans
+mathtext.it: DejaVu Sans:italic
+mathtext.bf: DejaVu Sans:bold
+mathtext.sf: DejaVu Sans
+mathtext.cal: DejaVu Sans
+text.color: 0.12
+axes.edgecolor: 0.12
+axes.labelcolor: 0.12
+xtick.color: 0.12
+ytick.color: 0.12
+axes.linewidth: 0.6
+xtick.direction: in
+ytick.direction: in
+xtick.major.size: 2.5
+ytick.major.size: 2.5
+xtick.major.width: 0.6
+ytick.major.width: 0.6
+axes.grid: False
+legend.frameon: False
+figure.facecolor: white
+axes.facecolor: white
+savefig.facecolor: white
+path.simplify: False
+pdf.fonttype: 42
+svg.fonttype: none
+svg.hashsalt: APS-Bands

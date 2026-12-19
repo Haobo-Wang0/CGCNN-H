@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite this release when using the software and the Zenodo dataset when using the reference data."
+type: software
+title: "CGCNN-H"
+version: "1.0.0"
+url: "https://github.com/Haobo-Wang0/CGCNN-H/releases/tag/v1.0.0"
+authors:
+  - family-names: Wang
+    given-names: Haobo
+    affiliation: ShanghaiTech University
+  - family-names: Zheng
+    given-names: Fan
+    affiliation: ShanghaiTech University
+repository-code: "https://github.com/Haobo-Wang0/CGCNN-H"
+references:
+  - type: data
+    title: "Reference data and trained models for scalable Wannier Hamiltonian learning with long-range electrostatics in MAPbI₃"
+    authors:
+      - family-names: Wang
+        given-names: Haobo
+      - family-names: Zheng
+        given-names: Fan
+    doi: "10.5281/zenodo.25428102"
+    version: "1.0.0"

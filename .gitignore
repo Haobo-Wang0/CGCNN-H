@@ -1,0 +1,15 @@
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+/results/
+/quick-results/
+/working-copy/
+/code/quick-results/
+/outputs/
+*.log
