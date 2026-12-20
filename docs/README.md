@@ -38,15 +38,3 @@ The [2,592-atom snapshot](../data/benchmark/structures/32.vasp) has 2,808 Wannie
 [![Force errors in the ten temperature and supercell groups](Fig3.png)](Fig3.pdf)
 
 [Table S6](Table_S6.csv) gives unrounded RMSEs for the energy per atom, force components and six independent stress components in meV/atom, meV/Å and GPa, respectively. Each of the ten groups contains four test structures. The [source metadata](../data/force_field/force_reference_metrics.csv) record the stress errors in MPa. At 150 K in the 96-atom cubic cell the force RMSEs are 7.03 meV/Å for MACE and 2.42 meV/Å for MACE–LES.
-
-### Numerical precision
-
-The distributed CSV retains the precision of the archived predictions. Three MACE–LES stress RMSEs round differently from the values printed in the submitted supplement when rounded directly to four decimal places. This does not change the comparison.
-
-| Temperature (K) | Supercell | Archived RMSE (GPa) | Direct rounding (GPa) | Submitted Table S6 (GPa) |
-| ---: | --- | ---: | ---: | ---: |
-| 150 | 4 × 2√2 × √2 | 0.00374514 | 0.0037 | 0.0038 |
-| 450 | 4 × 2√2 × √2 | 0.00754806 | 0.0075 | 0.0076 |
-| 450 | 8 × √2 × √2 | 0.00574583 | 0.0057 | 0.0058 |
-
-Fresh predictions may differ slightly at floating-point precision. For example, the MACE energy RMSE for the 300 K 8 × √2 × √2 cell is 0.08543 meV/atom in the archive and approximately 0.08556 meV/atom in the CPU check. The calculation records its source in the final CSV column.
