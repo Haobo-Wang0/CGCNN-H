@@ -2,8 +2,6 @@
 
 **Scalable Wannier Hamiltonian learning with long-range electrostatics for dynamically disordered materials**
 
-Haobo Wang and Fan Zheng · ShanghaiTech University
-
 This package evaluates four trained models for methylammonium lead iodide (MAPbI₃). The Hamiltonian benchmarks test transfer across supercell shapes and sizes. The interatomic potential benchmarks compare predictions with density functional theory (DFT) at three temperatures.
 
 | Results | What is compared | Data |
